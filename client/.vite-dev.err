@@ -1,0 +1,13 @@
+[31mfailed to load config from C:\Users\aryan\OneDrive\Desktop\AI Resume Analyser\client\vite.config.js[39m
+[31merror when starting dev server:
+Error: spawn EPERM
+    at ChildProcess.spawn (node:internal/child_process:420:11)
+    at Object.spawn (node:child_process:754:9)
+    at ensureServiceIsRunning (C:\Users\aryan\OneDrive\Desktop\AI Resume Analyser\client\node_modules\esbuild\lib\main.js:1978:29)
+    at build (C:\Users\aryan\OneDrive\Desktop\AI Resume Analyser\client\node_modules\esbuild\lib\main.js:1876:26)
+    at bundleConfigFile (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/chunks/config.js:36023:23)
+    at async bundleAndLoadConfigFile (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/chunks/config.js:36012:18)
+    at async loadConfigFromFile (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/chunks/config.js:35981:42)
+    at async resolveConfig (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/chunks/config.js:35632:22)
+    at async _createServer (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/chunks/config.js:27938:67)
+    at async CAC.<anonymous> (file:///C:/Users/aryan/OneDrive/Desktop/AI%20Resume%20Analyser/client/node_modules/vite/dist/node/cli.js:572:18)[39m

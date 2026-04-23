@@ -1,0 +1,5 @@
+
+> ai-resume-analyser-server@1.0.0 start
+> node src/index.js
+
+API server listening on http://127.0.0.1:4000
